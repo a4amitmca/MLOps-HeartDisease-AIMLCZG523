@@ -3,36 +3,35 @@
 __pycache__/
 *.py[cod]
 *.pyo
-
-# Virtual environments
 .venv/
 venv/
 
-# Jupyter
-.ipynb_checkpoints/
-
-# Environment variables and secrets
+# Environment variables
 .env
 .env.*
-!.env.example
-
-# Model artifacts
-models/*.pkl
-models/*.joblib
-mlruns/
-
-# Logs
-*.log
-
-# Local databases
-*.db
 
 # IDE
 .vscode/
 .idea/
 
-# OS
-.DS_Store
+# MLflow
+mlflow.db
+mlruns/
+
+# Dataset files
+data/raw/
+data/processed/
+
+# Generated outputs
+outputs/
+*.log
 
 # Temporary files
-*.tmp
+.DS_Store
+.ipynb_checkpoints/
+
+
+# Testing and coverage
+.pytest_cache/
+.coverage
+htmlcov/

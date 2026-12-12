@@ -1,0 +1,15 @@
+.venv/
+venv/
+.git/
+__pycache__/
+*.pyc
+.env
+.env.*
+data/raw/
+data/processed/
+outputs/
+notebooks/
+evidence/
+mlruns/
+mlflow.db
+.ipynb_checkpoints/
